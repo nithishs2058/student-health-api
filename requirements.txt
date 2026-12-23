@@ -1,0 +1,4 @@
+fastapi
+uvicorn 
+
+# python -m pip install -r requirements.txt
